@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="627.0" prefWidth="457.0" spacing="20.0" style="-fx-background-color: grey;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.whislist1.whislitst1Controller">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+
+    <Label fx:id="welcomeText" alignment="CENTER" graphicTextGap="2.0" prefHeight="48.0" prefWidth="224.0" text="Welcome to wishlist">
+      <font>
+         <Font size="22.0" />
+      </font></Label>
+   <Label prefHeight="34.0" prefWidth="355.0" text="name of the item you want to buy:">
+      <font>
+         <Font size="23.0" />
+      </font>
+   </Label>
+   <TextField fx:id="text" promptText="enter a item" />
+   <Label prefHeight="53.0" prefWidth="119.0" text="Item cost:">
+      <font>
+         <Font size="27.0" />
+      </font></Label>
+   <TextField fx:id="num1" promptText="enter a number" />
+   <Label text="number of months:">
+      <font>
+         <Font size="25.0" />
+      </font>
+   </Label>
+   <TextField fx:id="num2" promptText="how many months are you willing to save up" />
+    <Button onAction="#onHelloButtonClick" style="-fx-background-color: green;" text="calculate">
+      <font>
+         <Font size="15.0" />
+      </font></Button>
+   <Label fx:id="amount" text="Label" wrapText="true">
+      <font>
+         <Font size="29.0" />
+      </font>
+   </Label>
+</VBox>
